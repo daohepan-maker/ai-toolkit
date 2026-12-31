@@ -38,6 +38,8 @@
 | **10** | **Hypit 视频导演**（`hypit`） | **第三方技能 / 全 Agent 通用**（原用于 Antigravity / Codex） | 通过生成式素材和组件化编排，一站式导演和制作创意视频 | 复制 `toolkit/skills/hypit` 到本地技能目录 |
 | **11** | **抖音小站互动内容开发**（`douyin-interact-bridge-skill`） | **抖音小站官方技能 / 全 Agent 通用**（原用于 Antigravity） | 制作、打包、上传抖音移动端互动网页 / 小游戏（因官方素材包超 180MB，未塞进仓库） | 先复制 `toolkit/skills/douyin-interact-bridge-skill` 中的说明与脚本，需要完整素材时再用抖音小站官方 CLI 补齐 |
 | **16** | **fframes 极速代码视频引擎**（`fframes-video`） | **开源官方技能 / 全 Agent 通用**（MIT 免费商用，Rust + Skia Vulkan 显卡直出） | 用代码做高质感 MG 动效、宣传片、3D 镜头和 AI 辅助秒级精修，比浏览器截图方案快 30 倍 | 执行 `npx -y skills add https://fframes.studio --all -y`（或复制 `toolkit/skills/fframes-video`）；本机配好 Rust + LLVM（`LIBCLANG_PATH`）+ FFmpeg 9.0 共享库（`FFMPEG_DIR`）+ MSVC/Windows SDK（Windows 可零管理员弹窗便携部署）后执行 `cargo install --locked cargo-fframes` |
+| **17** | **兼容性分析多域知识库**（`compat-kb`，私有库） | **主人私有仓库 / 全 Agent 通用**（脱敏登记，仅授权账号可访问） | 涵盖编程调试、格式兼容性分析与结构还原等 2120 项技能，带关键词倒排索引与三层检索，省 99% Token | 需已登录主人 GitHub 账号后执行 `git clone https://github.com/daohepan-maker/compat-kb.git C:\tools\compat-lab\kb`，并配合 `rules/compat_kb.md` 按需调用 |
+| **18** | **IDA 9.4 Pro 分析工具** | **本地独立工具 / 全 Agent 配合使用** | 经典反汇编与反编译工具，把编译好的程序还原为伪代码、流程图和数据结构 | 本机独立部署（默认路径 `C:\tools\compat-lab\ida-9.4-pro\`，不进 Git 仓库） |
 
 ---
 
